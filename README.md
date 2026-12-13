@@ -1,6 +1,9 @@
 # GameStutter & Disk Doctor v1.0
 
-> **Download & Support on itch.io ($0 or Donate):** [https://yjynkiaw.itch.io/gamestutter-disk-doctor](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
+[![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/gamestutter-disk-doctor](https://yjynkiaw.itch.io/gamestutter-disk-doctor)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 ![GameStutter & Disk Doctor v1.0](./poster_en.png)
 
@@ -10,9 +13,8 @@ Stop guessing why your PC games stutter, crash to desktop, or fill up your C: dr
 
 ## Download (Free Portable Windows EXE)
 
-- **itch.io Page ($0 or Donate):** [GameStutter & Disk Doctor v1.0 on itch.io](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
+- **itch.io Page (Free / Name Your Own Price on itch.io):** [GameStutter & Disk Doctor v1.0 on itch.io](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
 
-- **Direct Download (v1.0.0):** [GameStutter_Disk_Doctor_v1.0.exe](https://github.com/Aa8601213213/gamestutter-disk-doctor/releases/latest)
 - Single standalone `.exe` - no installer, no background service, 100% offline local checkup.
 
 ## 4 Built-In Diagnostic & Rescue Modules
