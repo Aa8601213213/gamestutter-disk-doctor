@@ -1,11 +1,11 @@
-# GameStutter & Disk Doctor v1.0
+# GameStutter & Disk Doctor v1.1
 
 [![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
 
 > **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/gamestutter-disk-doctor](https://yjynkiaw.itch.io/gamestutter-disk-doctor)  
 > Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
-![GameStutter & Disk Doctor v1.0](./poster_en.png)
+![GameStutter & Disk Doctor v1.1](./poster_en.png)
 
 > **Zero Memory Read | Zero Kernel Drivers | 1-Minute PC Game Checkup & Reversible Fix**
 
@@ -13,7 +13,7 @@ Stop guessing why your PC games stutter, crash to desktop, or fill up your C: dr
 
 ## Download (Free Portable Windows EXE)
 
-- **itch.io Page (Free / Name Your Own Price on itch.io):** [GameStutter & Disk Doctor v1.0 on itch.io](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
+- **itch.io Page (Free / Name Your Own Price on itch.io):** [GameStutter & Disk Doctor v1.1 on itch.io](https://yjynkiaw.itch.io/gamestutter-disk-doctor)
 
 - Single standalone `.exe` - no installer, no background service, 100% offline local checkup.
 
@@ -45,3 +45,9 @@ Stop guessing why your PC games stutter, crash to desktop, or fill up your C: dr
 
 - Windows 10 / Windows 11 (64-bit)
 - No Python or runtime installation required.
+
+## What's New in V1.1
+
+- **GPU VRAM Detection:** Real-time VRAM capacity and pressure diagnostics.
+- **Commit-Memory Redline:** Alerts when Windows pagefile / commit charge approaches stutter thresholds.
+- **4-Step Town Texture-Reload Rescue Card:** Quick guided recovery for sudden texture-streaming hitches.
